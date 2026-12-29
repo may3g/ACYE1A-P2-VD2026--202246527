@@ -1,5 +1,4 @@
-// ===== main.s: programa principal =====
-// Contiene: macros, menu (main), manejo del BMP (bmp) e impresion (imprimir)
+// ===== programa principal =====
 // Los filtros estan en filtros.s
 
 // ============================================================
@@ -81,7 +80,7 @@ _start:
 
     mov x0, #0
     ldr x1, =ruta
-    mov x2, #255
+    mov x2, #100
     mov x8, #63                  // read
     svc #0
     cmp x0, #1

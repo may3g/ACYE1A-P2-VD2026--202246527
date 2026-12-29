@@ -159,7 +159,7 @@ salir:
 .global imagen
 
 .section .bss
-ruta:    .skip 256               // ruta que escribe el usuario
+ruta:    .skip 100               // ruta que escribe el usuario
 tam:     .skip 8                 // bytes que tiene la imagen cargada
 imagen:  .skip 16777216          // 16 MiB para la imagen
 

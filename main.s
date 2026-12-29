@@ -54,7 +54,7 @@
 // MAIN: arranque y menu
 // ============================================================
 .section .data
-msg_ruta:  .ascii "Ruta absoluta: "
+msg_ruta:  .ascii "ruta absoluta: "
 len_ruta = . - msg_ruta
 msg_menu:  .ascii "\n==== MENU PRINCIPAL ====\n1. Aplicar filtro sepia\n2. Aplicar escala de grises\n3. Aplicar negativo fotografico\n4. Ocultar mensaje en la imagen\n5. Extraer mensaje de la imagen\n6. Salir\n========================\nSeleccione una opcion: "
 len_menu = . - msg_menu
@@ -64,12 +64,13 @@ msg_fin:   .ascii "Creado\n"
 len_fin = . - msg_fin
 msg_pend:  .ascii "No disponible\n"
 len_pend = . - msg_pend
+
 out_sepia: .asciz "sepia.bmp"
 out_gris:  .asciz "gris.bmp"
 out_neg:   .asciz "negativo.bmp"
 
 .section .bss
-opcion:  .skip 16
+opcion:  .skip 2
 
 .section .text
 .global _start
@@ -114,10 +115,6 @@ menu:
     cmp w2, #'3'
     b.eq op_neg
     cmp w2, #'4'
-    b.eq no_disp
-    cmp w2, #'5'
-    b.eq no_disp
-    cmp w2, #'6'
     b.eq salir
     b menu
 
@@ -157,7 +154,7 @@ salir:
     svc #0
 
 // ============================================================
-// BMP: cargar, validar y guardar
+// BMP: cargar, validar, guardar
 // ============================================================
 .global imagen
 
@@ -244,8 +241,8 @@ cargar_err:
     mov x0, #-1
     ret
 
-// ---------- guardar: escribe la imagen en el archivo cuyo nombre viene en x0 ----------
-// devuelve x0 = 0 si todo bien, -1 si hay error
+// ---------- scribe la imagen en el archivo que viene en x0 ----------
+
 guardar:
     mov x1, x0                   // nombre
     mov x0, #-100
@@ -337,8 +334,7 @@ pn_loop:
     svc #0
     ret
 
-// ---------- traza_lineal: muestra la cuenta del primer pixel (sepia o gris) ----------
-// x0 = matriz, w1 = cantidad de filas, x2 = textos de cada fila, x3 = primer pixel
+// ---------- muestra la cuenta del primer pixel ----------
 
 traza_lineal:
     stp x29, x30, [sp, #-16]!
@@ -403,8 +399,7 @@ tl_fila:
     ldp x29, x30, [sp], #16
     ret
 
-// ---------- traza_neg: muestra la cuenta del primer pixel (negativo) ----------
-// x0 = primer pixel
+// ---------- muestra la cuenta del primer pixel (negativo) ----------
 
 traza_neg:
     stp x29, x30, [sp, #-16]!

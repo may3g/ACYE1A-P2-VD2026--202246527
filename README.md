@@ -203,7 +203,14 @@ Píxel de prueba R=237, G=28, B=36:
 
 ### Capturas
 
-_(Aquí van las capturas de la ejecución. Guardarlas en la carpeta `capturas/`.)_
+SEPIA:
+<img width="1299" height="779" alt="imagen" src="https://github.com/user-attachments/assets/0bf86c2c-7d27-4be2-802d-1e716483a07c" />
+GRISES:
+<img width="1245" height="790" alt="imagen" src="https://github.com/user-attachments/assets/c080baa4-8170-4463-8d96-91156729798b" />
+NEGATIVO:
+<img width="1245" height="790" alt="imagen" src="https://github.com/user-attachments/assets/c078d83d-b81b-4af4-bbc8-6b80bd1a13b8" />
+
+
 
 | Prueba | Captura |
 |---|---|

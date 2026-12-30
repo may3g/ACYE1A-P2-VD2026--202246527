@@ -187,20 +187,6 @@ El programa muestra `Error` y no modifica nada cuando:
 - El offset de los píxeles es menor que 54 o se pasa del tamaño del archivo
 - No se puede crear el archivo de salida
 
-## 10. Pruebas
-
-### Entero contra decimal
-
-Píxel de prueba R=237, G=28, B=36:
-
-| Filtro | Canal | Con decimales | Con enteros (programa) |
-|---|---|---|---|
-| Sepia | R' | 121.48 | 121 |
-| Sepia | G' | 107.97 | 108 |
-| Sepia | B' | 84.13 | 84 |
-| Gris | gris | 91.40 | 91 |
-| Negativo | R', G', B' | 18, 227, 219 | 18, 227, 219 |
-
 ### Capturas
 
 SEPIA:
@@ -210,18 +196,6 @@ GRISES:
 NEGATIVO:
 <img width="1245" height="790" alt="imagen" src="https://github.com/user-attachments/assets/c078d83d-b81b-4af4-bbc8-6b80bd1a13b8" />
 
-
-
-| Prueba | Captura |
-|---|---|
-| Menú principal | ![menu](capturas/menu.png) |
-| Sepia con el primer píxel | ![sepia](capturas/sepia.png) |
-| Escala de grises con el primer píxel | ![gris](capturas/gris.png) |
-| Negativo con el primer píxel | ![negativo](capturas/negativo.png) |
-| Imagen con ancho que no es múltiplo de 4 | ![padding](capturas/padding.png) |
-| Ruta relativa | ![relativa](capturas/error_relativa.png) |
-| Archivo que no existe | ![noexiste](capturas/error_noexiste.png) |
-| Archivo que no es BMP | ![nobmp](capturas/error_nobmp.png) |
 
 ## 11. Lo que falta
 

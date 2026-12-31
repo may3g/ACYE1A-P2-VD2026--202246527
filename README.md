@@ -195,8 +195,3 @@ GRISES:
 <img width="1245" height="790" alt="imagen" src="https://github.com/user-attachments/assets/c080baa4-8170-4463-8d96-91156729798b" />
 NEGATIVO:
 <img width="1245" height="790" alt="imagen" src="https://github.com/user-attachments/assets/c078d83d-b81b-4af4-bbc8-6b80bd1a13b8" />
-
-
-## 11. Lo que falta
-
-Las opciones 4 (ocultar mensaje) y 5 (extraer mensaje) del menú todavía no están hechas. Si se eligen, el programa muestra `No disponible` y vuelve al menú.
